@@ -4,4 +4,6 @@ Test auth flow - check
 
 edit on new branch -- pr merge 
 
-re test of phase 6 
+phase 6 check with -- feature/payment
+
+feat: retest coord (MOB-8)
